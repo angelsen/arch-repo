@@ -2,7 +2,7 @@
 
 pkgname=kiro-angelsen
 epoch=1
-pkgver=1.5.49
+pkgver=1.7.43
 pkgrel=1
 pkgdesc="AI IDE for prototype to production by AWS"
 arch=('x86_64')
@@ -16,7 +16,7 @@ conflicts=('kiro')
 options=('!strip' '!emptydirs')
 install="${pkgname}.install"
 source=("kiro-ide-${pkgver}-stable-linux-x64.deb::https://prod.download.desktop.kiro.dev/releases/stable/linux-x64/signed/${pkgver}/deb/kiro-ide-${pkgver}-stable-linux-x64.deb")
-sha512sums=('5fa173967d30c1782200c9948de62e4c0466b5625d3e47d7a6dd5694a7b7523c42019c6f6317d69c39edbdda6be4e6a0e354fbf812f478e5f9cfb9503fead95b')
+sha512sums=('eced4de0ba11808f4ccf749a670630c7cd8d2ca9a4b295136b0428542e5ee12a28c2b5ebc6a5749dbe4b7e5a3384d80fced84ce140bd8192b8d0db669fcaf0e9')
 
 package() {
     # Extract the data from the deb package

@@ -2,7 +2,7 @@
   "packages": [
     {
       "name": "antigravity-cli-angelsen",
-      "version": "1.5.19-1",
+      "version": "1.5.32-1",
       "description": "Google's Antigravity terminal coding agent",
       "url": "https://antigravity.google/product/antigravity-cli",
       "files": [
@@ -12,7 +12,7 @@
     },
     {
       "name": "bambu-studio-angelsen",
-      "version": "02.09.02.62-1",
+      "version": "02.09.02.65-1",
       "description": "Cutting-edge slicing software for BambuLab 3D printers",
       "url": "https://github.com/bambulab/BambuStudio",
       "files": [
@@ -24,7 +24,7 @@
     },
     {
       "name": "claude-code-angelsen",
-      "version": "2.1.332-1",
+      "version": "2.1.348-1",
       "description": "An agentic coding tool by Anthropic that lives in your terminal",
       "url": "https://docs.anthropic.com/en/docs/agents-and-tools/claude-code/overview",
       "files": [
@@ -33,21 +33,21 @@
     },
     {
       "name": "codex-angelsen",
-      "version": "0.172.0-1",
+      "version": "0.178.0-1",
       "description": "OpenAI's coding agent that runs in your terminal",
       "url": "https://github.com/openai/codex",
       "files": []
     },
     {
       "name": "forge-cli-angelsen",
-      "version": "16.0.0-1",
+      "version": "16.2.0-1",
       "description": "A command line interface for managing Atlassian-hosted apps",
       "url": "https://developer.atlassian.com/platform/forge",
       "files": []
     },
     {
       "name": "google-chrome-stable-angelsen",
-      "version": "158.0.8127.88-1",
+      "version": "159.0.8154.107-1",
       "description": "Web browser from Google (Stable Channel)",
       "url": "https://www.google.com/chrome",
       "files": [
@@ -65,7 +65,7 @@
     },
     {
       "name": "kiro-angelsen",
-      "version": "1.5.49-1",
+      "version": "1.7.43-1",
       "description": "AI IDE for prototype to production by AWS",
       "url": "https://kiro.aws",
       "files": [
@@ -110,14 +110,14 @@
     },
     {
       "name": "opencode-angelsen",
-      "version": "1.19.6-1",
+      "version": "2.5.1-1",
       "description": "An open source AI coding agent",
       "url": "https://opencode.ai",
       "files": []
     },
     {
       "name": "orval-angelsen",
-      "version": "8.49.0-1",
+      "version": "8.53.0-1",
       "description": "A swagger client generator for typescript",
       "url": "https://github.com/anymaniax/orval",
       "files": []
@@ -131,7 +131,7 @@
     },
     {
       "name": "rustdesk-bin-angelsen",
-      "version": "1.5.3-1",
+      "version": "1.5.5-1",
       "description": "Remote desktop software, the open source TeamViewer alternative",
       "url": "https://rustdesk.com",
       "files": [
@@ -140,14 +140,14 @@
     },
     {
       "name": "shopify-cli-angelsen",
-      "version": "5.1.0-1",
+      "version": "5.2.5-1",
       "description": "A CLI tool to build for the Shopify platform",
       "url": "https://github.com/Shopify/cli",
       "files": []
     },
     {
       "name": "teamviewer-angelsen",
-      "version": "15.83.3-1",
+      "version": "15.85.3-1",
       "description": "All-in-one software for remote support, remote access, and online meetings",
       "url": "https://www.teamviewer.com",
       "files": [

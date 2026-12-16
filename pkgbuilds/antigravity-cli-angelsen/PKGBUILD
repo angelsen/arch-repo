@@ -1,10 +1,10 @@
 # Maintainer: Fredrik Angelsen <fredrikangelsen@gmail.com>
 
 pkgname=antigravity-cli-angelsen
-pkgver=1.5.19
+pkgver=1.5.32
 # Changes with every release; both come from the manifest at
 # https://antigravity-cli-auto-updater-974169037036.us-central1.run.app/manifests/linux_amd64.json
-_build=4821414830800896
+_build=6473668667244544
 pkgrel=1
 provides=('antigravity-cli' 'agy')
 conflicts=('antigravity-cli' 'agy')
@@ -21,7 +21,7 @@ optdepends=(
 source=("agy-${pkgver}.tar.gz::https://storage.googleapis.com/antigravity-public/antigravity-cli/${pkgver}-${_build}/linux-x64/cli_linux_x64.tar.gz"
     "${pkgname}.sh"
     "TERMS")
-sha256sums=('971a4aa707fb0886d4e1df5f1f50bad7b01aa492d0b1f13df4ea7402e96dae90'
+sha256sums=('e27ebe5049e0dd31d5d7340ac02375e15cacc892e879050343ad2446ffb35a5b'
             'aa7f468113dbd5174faa2ab65fcffe0df0f1503156aa5e8b3ec98db805c3b539'
             'ffb72aecece4b64d93159170d97520c5fb3f1df24703e937a271ee323b16e5d7')
 

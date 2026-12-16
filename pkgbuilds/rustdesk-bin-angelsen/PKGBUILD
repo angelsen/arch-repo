@@ -2,7 +2,7 @@
 
 pkgname=rustdesk-bin-angelsen
 _pkgname=rustdesk
-pkgver=1.5.3
+pkgver=1.5.5
 pkgrel=1
 pkgdesc="Remote desktop software, the open source TeamViewer alternative"
 arch=('x86_64')
@@ -13,7 +13,7 @@ provides=('rustdesk')
 conflicts=('rustdesk' 'rustdesk-bin')
 install=${pkgname}.install
 source=("https://github.com/rustdesk/rustdesk/releases/download/${pkgver}/${_pkgname}-${pkgver}-0-${CARCH}.pkg.tar.zst")
-sha256sums=('e880bc2c3dfb5e22a4a9418945fbe963453f7579bc5692237f24cb59eb1a278f')
+sha256sums=('f77ae8e958b41cc395b74c5f64536761e961cb19c421642fae3fd443045a3501')
 
 package() {
     # Extract the upstream package, excluding metadata files

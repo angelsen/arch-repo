@@ -1,7 +1,7 @@
 # Maintainer: Fredrik Angelsen <fredrikangelsen@gmail.com>
 
 pkgname=teamviewer-angelsen
-pkgver=15.83.3
+pkgver=15.85.3
 pkgrel=1
 pkgdesc="All-in-one software for remote support, remote access, and online meetings"
 arch=('x86_64')
@@ -37,7 +37,7 @@ install="${pkgname}.install"
 source=("https://dl.teamviewer.com/download/linux/version_${pkgver%%.*}x/teamviewer_${pkgver}_amd64.deb"
     "teamviewer-eula-${pkgver}.pdf::https://media.teamviewer.com/is/content/teamviewergmbh/teamviewer/central-image-hub/pdf/en/teamviewer-eula-en.pdf")
 # The EULA URL is unversioned and gets revised in place, so its checksum is skipped.
-sha256sums=('f3130d24edbe259ef5ba46a543c6d5a823aea2a14f533834f2e484bfdca68909'
+sha256sums=('ae209f99af4bced862139e6b178da9cd305a72bc80a3ca8064eb73121bdf83d8'
             'SKIP')
 
 package() {

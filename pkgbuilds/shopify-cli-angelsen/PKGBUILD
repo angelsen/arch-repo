@@ -3,7 +3,7 @@
 pkgname=shopify-cli-angelsen
 _npmname=@shopify/cli
 _pkgname=cli
-pkgver=5.1.0
+pkgver=5.2.5
 pkgrel=1
 pkgdesc="A CLI tool to build for the Shopify platform"
 arch=('x86_64')
@@ -16,7 +16,7 @@ conflicts=('shopify-cli')
 source=("https://registry.npmjs.org/${_npmname}/-/${_pkgname}-${pkgver}.tgz"
     "LICENSE-${pkgver}::https://raw.githubusercontent.com/Shopify/cli/main/LICENSE")
 noextract=("${_pkgname}-${pkgver}.tgz")
-sha256sums=('cc243d8056803e700c1d9038285adcafeea37de624633a8babf0610b60f73858'
+sha256sums=('9e2e23dddc40c71892638af354c29cc9b4aeb7c5a10a49c074e3931c1e7a1ffc'
             '40614f57726c0804b64757fcf155ebfb59c9dddfc27cc17c7717e2993571c771')
 
 package() {

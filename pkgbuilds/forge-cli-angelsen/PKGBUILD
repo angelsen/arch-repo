@@ -3,7 +3,7 @@
 pkgname=forge-cli-angelsen
 _npmname=@forge/cli
 _pkgname=cli
-pkgver=16.0.0
+pkgver=16.2.0
 pkgrel=1
 pkgdesc="A command line interface for managing Atlassian-hosted apps"
 arch=('x86_64')
@@ -15,7 +15,7 @@ provides=('forge-cli')
 conflicts=('forge-cli')
 source=("https://registry.npmjs.org/${_npmname}/-/${_pkgname}-${pkgver}.tgz")
 noextract=("${_pkgname}-${pkgver}.tgz")
-sha256sums=('52b797e65208195af28778cd4e4967274b81f8973d9bbd47d04700046993be34')
+sha256sums=('1a5aff32b73b2d1f858b489784bcc9daeb399faa9d85deb6aa7024eaa8206ca8')
 
 package() {
     local npm_cache="${srcdir}/npm-cache"

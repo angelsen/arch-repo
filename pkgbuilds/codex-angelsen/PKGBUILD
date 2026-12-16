@@ -1,7 +1,7 @@
 # Maintainer: Fredrik Angelsen <fredrikangelsen@gmail.com>
 
 pkgname=codex-angelsen
-pkgver=0.172.0
+pkgver=0.178.0
 pkgrel=1
 provides=('openai-codex')
 conflicts=('openai-codex' 'openai-codex-bin')
@@ -23,7 +23,7 @@ _raw="https://raw.githubusercontent.com/openai/codex/rust-v${pkgver}"
 source=("codex-${pkgver}.tar.zst::${_release}/codex-package-${CARCH}-unknown-linux-musl.tar.zst"
     "LICENSE-${pkgver}::${_raw}/LICENSE"
     "LICENSE-NOTICE-${pkgver}::${_raw}/NOTICE")
-sha256sums=('40e15ab97830b71a642a4b7328ca4c301bf0b5e0faafe68aaa6e1a94b04ff15f'
+sha256sums=('3da0545a06abce845d6d4fa13d1ef39e305abf243d0906f046b37771980c70e8'
             'd17f227e4df5da1600391338865ce0f3055211760a36688f816941d58232d8dc'
             '9d71575ecfd9a843fc1677b0efb08053c6ba9fd686a0de1a6f5382fd3c220915')
 
