@@ -2,7 +2,7 @@
 
 pkgname=claude-code-angelsen
 pkgver=2.1.348
-pkgrel=1
+pkgrel=2
 provides=('claude-code')
 conflicts=('claude-code')
 pkgdesc="An agentic coding tool by Anthropic that lives in your terminal"
